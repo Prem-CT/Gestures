@@ -1,0 +1,26 @@
+{
+  "hello": {
+    "gloss": "hello",
+    "intent": "statement/emotion"
+  },
+  "how_are_you": {
+    "gloss": "how are you",
+    "intent": "question"
+  },
+  "please_help": {
+    "gloss": "please help",
+    "intent": "command"
+  },
+  "thank_you": {
+    "gloss": "thank you",
+    "intent": "statement/emotion"
+  },
+  "where_bathroom": {
+    "gloss": "where is the bathroom",
+    "intent": "question"
+  },
+  "stop": {
+    "gloss": "stop",
+    "intent": "command"
+  }
+}
